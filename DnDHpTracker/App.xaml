@@ -1,0 +1,13 @@
+﻿<Application x:Class="DnDHpTracker.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:DnDHpTracker.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Dark.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <converters:HpColorConverter x:Key="HpColorConverter"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
