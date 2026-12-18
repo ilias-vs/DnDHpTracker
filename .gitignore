@@ -1,0 +1,86 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider solution cache and user files
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+!**/packages/templates/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Ll]og*.txt
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Auto-generated tooling
+Generated Files/
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_pkginfo.txt
+*.appx
+
+# Publish and deployment output
+publish/
+*.publishsettings
+
+# OS generated files
+[Dd]esktop.ini
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~*
+
+# Backup files from text editors that use them
+*.bak
+*.bak.*
+*.~*~
+
+# Rider / ReSharper
+_observer/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Azure Build artifacts
+build/
+*.azurepubxml.user
